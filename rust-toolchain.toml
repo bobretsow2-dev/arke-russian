@@ -1,0 +1,5 @@
+# Pinned so a new stable release can't break the build with new clippy lints
+[toolchain]
+channel = "1.100.0"
+profile = "minimal"
+targets = ["x86_64-pc-windows-msvc"]

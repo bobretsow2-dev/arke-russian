@@ -1,0 +1,46 @@
+Arke — Russian localization (unofficial fork)
+=============================================
+
+This repository is a fork of **Arke** by Koimsurai — https://github.com/Koimsurai/Arke —
+taken from version 0.11.2, with a Russian translation of the user interface added.
+
+Original work: Copyright (C) the Arke contributors. Arke is free software under the
+GNU Affero General Public License v3.0 (see LICENSE). This fork is distributed under the
+same license. The original author and project are not affiliated with this fork and do
+not support it.
+
+Changes made on 2026-12-05
+--------------------------
+
+  crates/app/locales/app.yml                            `ru:` line under every key (1469 keys),
+                                                        plus the new key `settings.language_ru`
+  crates/core/locales/core.yml                          `ru:` line under every key (87 keys)
+  crates/remote/locales/remote.yml                      `ru:` line under every key (20 keys)
+  crates/app/src/settings.rs                            new `Language::Ru`, locale "ru"
+  crates/app/src/workspace/settings_panel/appearance.rs  "Русский" in the language dropdown
+  crates/app/src/tests/source_checks.rs                 the locale test knows "ru"
+  crates/platform/src/windows.rs                        `locale_for()`: "ru*" maps to "ru"
+  README.md, README.ru.md, NOTICE                       fork notes
+
+Each modified file carries a short notice at the top, as AGPL-3.0 section 5 asks.
+
+Source and license
+------------------
+
+The complete corresponding source of this fork is this repository. Third-party
+components and their licenses are listed in THIRD_PARTY_LICENSES.md and
+THIRD_PARTY_NOTICES.md, as in upstream.
+
+No warranty. This is not an official Arke release: update checks are disabled, and
+nothing is published to the upstream project's release channel.
+
+How the Russian translation was prepared
+----------------------------------------
+
+The translation follows Windows File Explorer's Russian terminology (папка, Проводник,
+Корзина) and keeps every `%{placeholder}` of the English text. Plural forms are handled
+the way Arke handles them: `<key>_one` / `<key>_other`, so the number always agrees with
+the noun (1 элемент / 2 элемента / 5 элементов).
+
+Corrections to the wording are welcome: open an issue here, or comment on
+https://github.com/Koimsurai/Arke/issues/877 in the upstream project.
