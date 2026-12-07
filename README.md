@@ -1,6 +1,14 @@
 <!-- Modified for the Russian localization (unofficial fork of Arke): see NOTICE. Changed on 2026-12-05. -->
-> **Русский интерфейс (неофициальный форк): [README.ru.md](README.ru.md).** Это не официальный
-> Arke: см. [NOTICE](NOTICE). / **Unofficial fork with a Russian translation** — [README.ru.md](README.ru.md).
+> ## ⚠️ Устарело
+>
+> **Русский язык появился в официальном Arke начиная с версии 0.12.0.**
+> Скачивайте здесь: https://github.com/Koimsurai/Arke/releases
+>
+> Этот репозиторий — форк Arke 0.11.2 с переводом интерфейса на русский язык,
+> сделанный до появления официальной локализации. Сейчас он не нужен:
+> официальная версия новее и поддерживается автором проекта.
+>
+> Репозиторий архивирован и больше не обновляется.
 
 <p align="center"><img src="crates/app/assets/brand/arke.svg" width="96" alt="Arke logo"></p>
 
